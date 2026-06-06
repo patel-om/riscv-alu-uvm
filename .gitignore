@@ -1,0 +1,16 @@
+# Simulation output
+work/
+transcript
+*.wlf
+*.vstf
+vsim.wlf
+vish_stacktrace.vstf
+*.ucdb
+cov_report/
+log_*.txt
+*.log
+vsim.*
+.Xil/
+xsim.dir/
+*.jou
+*.pb
